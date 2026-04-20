@@ -1,0 +1,23 @@
+# ══════════════════════════════
+# SEGURANÇA — nunca subir estes
+# ══════════════════════════════
+.streamlit/secrets.toml
+gerar_senha.py
+
+# Dados e uploads
+*.xlsx
+*.xls
+*.csv
+*.dbf
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
